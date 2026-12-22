@@ -597,6 +597,73 @@
       text-transform: uppercase;
       margin-top: 0.1rem;
     }
+    .exp-desc {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 300;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-top: 0.28rem;
+    }
+
+    /* ─── SKILLS & AWARDS ─── */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 3.4rem;
+    }
+    .skill-group {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      padding: 0.95rem 1.1rem;
+    }
+    .skill-group-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.6rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+    .skill-group-text {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.83rem;
+      font-weight: 300;
+      color: var(--text-dim);
+      line-height: 1.55;
+    }
+    .awards-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      margin-bottom: 3.4rem;
+    }
+    .award-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.8rem 1.05rem;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+    }
+    .award-title {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 400;
+      color: var(--ink);
+    }
+    .award-sub {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.62rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
 
     .section-quote {
       margin: 0.8rem 0 2.8rem;
@@ -1429,6 +1496,8 @@
       .intro-card .profile-avatar { width: 48px; }
       .card-grid { grid-template-columns: 1fr; }
       .card-grid .card:nth-child(n+5) { display: none; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .award-row { flex-direction: column; gap: 0.2rem; }
       .sport-grid { grid-template-columns: 1fr; }
       .gallery-marquee {
         mask-image: none;
@@ -1485,7 +1554,7 @@
       <a href="projects.html">Work</a>
       <a href="#experience">Experience</a>
       <a href="play.html">Play ↗</a>
-      <a href="mailto:hello@shashankseth.in" class="nav-contact-btn">Contact</a>
+      <a href="mailto:work.shnk@gmail.com" class="nav-contact-btn">Contact</a>
     </div>
   </nav>
 
@@ -1507,7 +1576,7 @@
       <img class="profile-avatar" src="./shashank_files/face.png" alt="Shashank Seth"/>
     </div>
     <div>
-      <p class="intro-lead"><strong>Hi! I am Shashank.</strong> A <span class="intro-keyword">senior product designer</span> building <span class="intro-keyword">B2B</span>, <span class="intro-keyword">B2C</span>, <span class="intro-keyword">SaaS</span> and <span class="intro-keyword">AI</span> products from <span class="intro-keyword">0→1</span>—turning complex workflows into simple, scalable experiences.</p>
+      <p class="intro-lead"><strong>Hi! I am Shashank.</strong> A <span class="intro-keyword">Senior Product Designer</span> &amp; <span class="intro-keyword">AI Product Builder</span> with 5+ years of experience shaping <span class="intro-keyword">AI</span>, <span class="intro-keyword">education</span>, <span class="intro-keyword">fintech</span> and <span class="intro-keyword">consumer</span> products from discovery to launch—combining product strategy, interaction design and AI-assisted rapid prototyping.</p>
       <div class="profile-meta">
         <span class="meta-item">
           <svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="6" cy="6" r="4"/><path d="M6 2v4l2.5 1.5"/></svg>
@@ -1625,10 +1694,20 @@
   <div class="exp-list">
 
     <div class="exp-row">
+      <div class="exp-thumb" style="background:#1c1a16;" data-tooltip="Independent · AI Product Builder"><span>IND</span></div>
+      <div>
+        <div class="exp-company">Independent Product Designer &amp; AI Product Builder</div>
+        <div class="exp-role">Earnnest · Ambill · AstralYogi · Summer / Toast</div>
+        <div class="exp-desc">0→1 product design, branding, and AI-assisted prototyping across fintech, CFO automation, consumer AI, and hospitality POS/KDS systems.</div>
+      </div>
+      <div class="exp-period">Feb 2024 – Present</div>
+    </div>
+
+    <div class="exp-row">
       <div class="exp-thumb" style="background:#201828;" data-tooltip="Bhopal Skateboarding"><a href="bhopal-sb.html"><img src="./shashank_files/logo-bhopalsb.png" alt="Bhopal SB" style="width:30px;height:30px;object-fit:contain;display:block;"/></a></div>
       <div>
         <div class="exp-company"><a href="bhopal-sb.html" style="color:inherit;text-decoration:none;">Bhopal SB</a></div>
-        <div class="exp-role">Founder · Creative, Product & Community</div>
+        <div class="exp-role">Founder · Creative, Product &amp; Community</div>
       </div>
       <div class="exp-period">2024 – Present</div>
     </div>
@@ -1638,8 +1717,9 @@
       <div>
         <div class="exp-company">Wayground (formerly Quizizz)</div>
         <div class="exp-role">Product Designer</div>
+        <div class="exp-desc">Designed Quizizz AI authoring (cutting quiz creation from 17 to 3 min), Paper Mode, and Avatars supporting adoption across AU, ID, BR &amp; UK.</div>
       </div>
-      <div class="exp-period">2022 – 2024</div>
+      <div class="exp-period">Oct 2022 – Feb 2024</div>
     </div>
 
     <div class="exp-row">
@@ -1647,8 +1727,9 @@
       <div>
         <div class="exp-company">GetMega</div>
         <div class="exp-role">Product Designer</div>
+        <div class="exp-desc">Owned KYC, wallet &amp; LMS for 500K+ users. Raised first-attempt KYC approval from 68% to 85%, reduced game drop-off by 8%, and cut engineering testing time by 10% via a unified design system.</div>
       </div>
-      <div class="exp-period">2021 – 2022</div>
+      <div class="exp-period">Dec 2021 – Aug 2022</div>
     </div>
 
     <div class="exp-row">
@@ -1656,28 +1737,64 @@
       <div>
         <div class="exp-company">NVIDIA</div>
         <div class="exp-role">Software Design Intern</div>
+        <div class="exp-desc">Simplified display server settings in NVIDIA Control Panel and shipped RTX Voice AI audio interfaces using NVIDIA design guidelines.</div>
       </div>
-      <div class="exp-period">2019 – 2020</div>
+      <div class="exp-period">Dec 2019 – Jul 2020</div>
     </div>
 
     <div class="exp-row">
-      <div class="exp-thumb" style="background:#1a2430;" data-tooltip="Flytbase"><img src="./shashank_files/logo-flytbase.png" alt="Flytbase"/></div>
+      <div class="exp-thumb" style="background:#1a2430;" data-tooltip="FlytBase"><img src="./shashank_files/logo-flytbase.png" alt="FlytBase"/></div>
       <div>
-        <div class="exp-company">Flytbase</div>
-        <div class="exp-role">Summer Internship · Product Design</div>
+        <div class="exp-company">FlytBase</div>
+        <div class="exp-role">Product Design</div>
+        <div class="exp-desc">Designed inventory flows linking drones to warehouse management systems (WMS).</div>
       </div>
-      <div class="exp-period">Summer 2019</div>
+      <div class="exp-period">May 2019 – Jul 2019</div>
     </div>
 
     <div class="exp-row">
       <div class="exp-thumb" style="background:#221d16;" data-tooltip="MITID"><img src="./shashank_files/logo-mitid.png" alt="MITID"/></div>
       <div>
-        <div class="exp-company">MIT Institute of Design (MITID)</div>
-        <div class="exp-role">Bachelor of Design (User Experience Design & Research)</div>
+        <div class="exp-company">MIT Institute of Design, Pune</div>
+        <div class="exp-role">Bachelor of Design (B.Des) · User Experience Design &amp; Research</div>
       </div>
       <div class="exp-period">2016 – 2020</div>
     </div>
 
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section-label" id="skills">Skills &amp; Tools</div>
+  <div class="skills-grid">
+    <div class="skill-group">
+      <div class="skill-group-label">Product</div>
+      <div class="skill-group-text">Product Strategy, Discovery, Problem Framing, 0→1 Product Design, Experimentation.</div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-label">Design</div>
+      <div class="skill-group-text">Interaction Design, UX Architecture, Design Systems, Prototyping, Visual Design.</div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-label">AI &amp; Prototyping</div>
+      <div class="skill-group-text">AI Product Design, AI Interaction Design, AI-assisted Development, Functional Prototyping.</div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-label">Tools</div>
+      <div class="skill-group-text">Figma, Figma Make, Claude, ChatGPT, Gemini, Adobe Creative Suite, Midjourney.</div>
+    </div>
+  </div>
+
+  <!-- AWARDS -->
+  <div class="section-label" id="awards">Awards</div>
+  <div class="awards-list">
+    <div class="award-row">
+      <span class="award-title">GESS 2024 Winner · Best Digital Educational Product</span>
+      <span class="award-sub">Wayground</span>
+    </div>
+    <div class="award-row">
+      <span class="award-title">Hackathon Winner · Gamification using Avatars</span>
+      <span class="award-sub">Quizizz</span>
+    </div>
   </div>
 
   <div class="section-label" id="side-projects">Other Projects</div>
@@ -1770,7 +1887,7 @@
       <small>Selected Archive</small>
       Browse all selected projects & case studies →
     </a>
-    <a href="mailto:hello@shashankseth.in" class="spotlight-card">
+    <a href="mailto:work.shnk@gmail.com" class="spotlight-card">
       <small>Have a project in mind?</small>
       Let’s talk & build something great →
     </a>
@@ -1781,7 +1898,8 @@
   <!-- FOOTER LINKS -->
   <div class="site-footer">
     <span>
-      <a href="mailto:hello@shashankseth.in">Email</a>
+      <a href="mailto:work.shnk@gmail.com">Email</a>
+      · <a href="tel:+917447697117">+91 7447697117</a>
       · <a href="https://www.linkedin.com/in/shankseth/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       · <a href="https://www.instagram.com/biglifee/" target="_blank" rel="noopener noreferrer">Instagram</a>
       · <a href="./shashank_files/cv-shashankseth-2026.pdf" target="_blank" rel="noopener noreferrer">Resume</a>

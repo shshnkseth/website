@@ -541,7 +541,7 @@ const CASES = {
     lede: "Architecting an integrated hospitality ecosystem spanning high-speed restaurant POS operations, kitchen coordination, and contactless consumer ordering.",
     role: "Product Designer",
     time: "V1 + V2",
-    year: "2019–21",
+    year: "2020–21",
     team: "Freelance",
     color: "#fb7185",
     logo: "logo-toast.png",
@@ -939,7 +939,7 @@ function renderCaseStudy() {
       body += `<div class="metrics">${s[2].map(m => `<div class="metric"><strong class="kinetic-number" data-target="${m[0]}">${m[0]}</strong><span>${m[1]}</span></div>`).join("")}</div>`;
     }
     if (s[3] === "nda" || (d.nda && i === 0)) {
-      body += `<div class="nda-callout"><span class="nda-lock">🔒</span><div><strong>Confidential Notice</strong><p>Certain proprietary details are protected under NDA. <a href="mailto:hello@shashankseth.in">Get in touch</a> to request an in-depth walkthrough.</p></div></div>`;
+      body += `<div class="nda-callout"><span class="nda-lock">🔒</span><div><strong>Confidential Notice</strong><p>Certain proprietary details are protected under NDA. <a href="mailto:work.shnk@gmail.com">Get in touch</a> to request an in-depth walkthrough.</p></div></div>`;
     }
     return `
       <section class="story" id="section-${i + 1}">
